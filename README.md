@@ -1,2 +1,2 @@
-# 26TH3916---LaiKhanhToan-BaiThiketthuchocphan
+# 26TH3916-LaiKhanhToan-BaiThiketthuchocphan
 Dự án thi kết thúc học phần
